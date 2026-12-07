@@ -22,6 +22,8 @@
 <p align="center"><sub>Built and run by <a href="https://gullylabs.xyz">Gully Labs</a>. You Think It, We Ship It.</sub></p>
 
 ---
+<p align="center"><sub>Community: <a href="https://t.me/GullyChain">Telegram news</a> · <a href="https://t.me/GullyChainDeploys">Deploys</a> · <a href="https://t.me/GullyBuyBot">BuyBot</a> · <a href="https://t.me/GullyChainBot">Chain Bot</a> · <a href="https://discord.com/invite/tY2ErsNNBp">Discord</a></sub></p>
+
 <!-- gully-header:end -->
 
 <p align="center"><a href="https://gullystudio.xyz"><img src="Documentation~/brand/x-banner-1500x500.png" width="750" height="250" alt="GullyStudio"></a></p>
@@ -105,7 +107,7 @@ Unity game ──GullyIdClient──▶ id.gullychain.xyz (Hydra OIDC)        su
           ──ITransactionSender──▶ player's account (passkey smart account, sponsored gas)
 ```
 
-Gully Chain Testnet: chain id `485590`, explorer `https://testnet-explorer.gullychain.xyz`, GullyArcade v1.0 at
+Gully Chain Testnet: chain id `485590`, explorer `https://testnet.gullyscan.xyz`, GullyArcade v1.0 at
 `0xe573789b235314661DEdDA08a18Ca261c069c872`.
 
 ## Networks
@@ -165,8 +167,8 @@ MIT, see `LICENSE.md`. (c) 2026 Gully Labs.
 <p align="center">
   <a href="https://gullylabs.xyz">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/powered-by-gully-labs-dark-2x.png">
-      <img alt="Powered by Gully Labs" src=".github/assets/powered-by-gully-labs-light-2x.png" width="254" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gully-labs-powered-by-dark.svg">
+      <img alt="Powered by Gully Labs" src=".github/assets/gully-labs-powered-by-light.svg" width="256" height="88">
     </picture>
   </a>
 </p>

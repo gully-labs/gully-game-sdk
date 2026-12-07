@@ -26,7 +26,7 @@ namespace GullyLabs.GameSdk.Tests
             Assert.AreEqual(GullyChain.TestnetX402Network, n.RequireX402Network());
             Assert.AreEqual(GullyChain.TestnetArcadeAddress, n.RequireArcadeAddress());
             Assert.AreEqual(GullyChain.TestnetArcadeAttestUrl, n.RequireArcadeAttestUrl());
-            Assert.AreEqual("https://testnet-explorer.gullychain.xyz/tx/0xabc", GullyChain.TxUrl("0xabc"));
+            Assert.AreEqual("https://testnet.gullyscan.xyz/tx/0xabc", GullyChain.TxUrl("0xabc"));
             Assert.AreEqual("https://rpc.gullyrpc.xyz/p/evm/485590", GullyChain.GullyRpcUrl("p"));
         }
 
