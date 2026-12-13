@@ -1,29 +1,28 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullystudio.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gullystudio-logo-transparent.png">
-      <img alt="Gully Studio" src=".github/assets/gullystudio-logo-on-dark-2400x1000.png" width="360">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>Web3 Gaming Studio &amp; Ad Network. Unity 3D games on Gully Chain.</b></p>
-
-<p align="center">Unity client for Gully ID sign-in, Gully Chain reads, Gully Pay x402 pay-per-call and Gully Arcade score attestation. MIT.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullystudio.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-game-sdk-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-game-sdk-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-game-sdk-dark.svg">
+    <img alt="Gully Studio: gully-game-sdk. A Unity SDK for Gully games. Gully ID sign-in, Gully Chain reads, Gully Pay x402 pay-per-call and Gully Arcade scores. Work in progress, on testnet." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-game-sdk-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullystudio.xyz"><img src="https://img.shields.io/badge/gullystudio.xyz-1E8BFF?style=for-the-badge&labelColor=06121F&logo=googlechrome&logoColor=06121F" alt="Website"></a>
-  <a href="https://docs.gullylabs.xyz"><img src="https://img.shields.io/badge/Docs-07121F?style=for-the-badge&labelColor=06121F&logo=readthedocs&logoColor=1E8BFF" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-07121F?style=for-the-badge&labelColor=06121F&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-07121F?style=for-the-badge&labelColor=06121F&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullystudio.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/site-dark.svg"><img alt="Website: gullystudio.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.gullystudio.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/docs-dark.svg"><img alt="Gully Studio docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/docs-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/github-light.svg" height="40"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/gully-labs/gully-game-sdk/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-labs/gully-game-sdk?color=1E8BFF"></a>
+  <a href="https://github.com/gully-labs/gully-game-sdk/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/gully-labs/gully-game-sdk/actions/workflows/ci.yml/badge.svg"></a>
 </p>
 
-<p align="center"><sub>Built and run by <a href="https://gullylabs.xyz">Gully Labs</a>. You Think It, We Ship It.</sub></p>
+**What it is:** A Unity 6 LTS client for the services Gully Studio games use. Work in progress (v0.1.0): Gully Chain and Arcade on testnet. MIT.  
+**Install:** `https://github.com/gully-labs/gully-game-sdk.git#v0.1.0` (Package Manager > Add package from git URL)  
+**First call:** `Samples > Arcade Quickstart`: import it from the package's Samples tab
 
 ---
-<p align="center"><sub>Community: <a href="https://t.me/GullyChain">Telegram news</a> · <a href="https://t.me/GullyChainDeploys">Deploys</a> · <a href="https://t.me/GullyBuyBot">BuyBot</a> · <a href="https://t.me/GullyChainBot">Chain Bot</a> · <a href="https://discord.com/invite/tY2ErsNNBp">Discord</a></sub></p>
-
 <!-- gully-header:end -->
 
 <p align="center"><a href="https://gullystudio.xyz"><img src="Documentation~/brand/x-banner-1500x500.png" width="750" height="250" alt="GullyStudio"></a></p>
